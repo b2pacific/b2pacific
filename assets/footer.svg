@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="90" viewBox="0 0 854 90">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#00ADD8"/>
+    </linearGradient>
+    <style>.w{animation:drift 8s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-60px)}}</style>
+  </defs>
+  <path class="w" fill="url(#g)" d="M0 40 C 140 0, 280 70, 427 35 S 720 5, 914 40 V90 H0Z"/>
+</svg>

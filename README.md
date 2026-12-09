@@ -1,12 +1,11 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1e3a5f&height=180&section=header&text=Prashant%20Pandey&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Platform%20Engineer%20%C2%B7%20Bengaluru%2C%20India&descAlignY=58&descSize=16" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Prashant Pandey · Backend & Platform Engineer" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00ADD8&center=true&vCenter=true&width=640&lines=I+build+identity+platforms+that+millions+log+in+through.;I+write+Go+that+makes+cloud+bills+smaller.;I+taught+an+AI+agent+to+do+on-call+triage.;Currently%3A+building+something+new+%F0%9F%9A%A7" alt="Typing SVG" /></a>
 
 <p>
-<a href="https://prashantpandey.dev"><img src="https://img.shields.io/badge/Website-000000?style=flat-square&logo=About.me&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/prashant-pandey-3545aa1ab/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/b2pacific"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
 <a href="https://dev.to/b2pacific"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=flat-square&logo=dev.to&logoColor=white" /></a>
@@ -111,11 +110,12 @@ var prashant = Engineer{
 | 🧠 [**local-mind**](https://github.com/b2pacific/local-mind) | A local-only personal agent: pgvector memory of your Gmail & WhatsApp, a small local model reasoning over it with tools, and it acts on the web only with your approval. | Python · Postgres · pgvector |
 | 🏭 [**sdlc-agent-team**](https://github.com/b2pacific/sdlc-agent-team) | Self-hosted multi-agent SDLC: an LLM router picks a pipeline (PM → Coding → Review → QA → Verifier) with retries, approval gates and an eval harness. | Python · LLMs |
 | 🔬 **Gophers Eye** | Feeds Go `pprof` traces through graph parsing + LLM analysis to find the expensive call stacks in a microservice. Profiling audits: 20 min → under 2. | Go · pprof · LLMs |
-| 🗂️ [**distributed_fs**](https://github.com/b2pacific/distributed_fs) | A distributed file system, because reading the papers wasn't enough. | Go |
-| 🔑 [**OAuth_Manager**](https://github.com/b2pacific/OAuth_Manager) | A GitHub-style OAuth provider you can drop in as a microservice, with scoped access and rate limiting. | TypeScript · Node |
 | 🌐 [**scriptdns**](https://github.com/b2pacific/scriptdns) | CLI DNS client with forward & reverse lookups across IPv4/IPv6. | JavaScript |
 | 🔌 [**WebPocket**](https://github.com/b2pacific/WebPocket) | Test your WebSocket servers without living in the browser console. | JavaScript |
-| 🧭 [**pathvisualiser**](https://github.com/b2pacific/pathvisualiser) | Watch Dijkstra, A\*, BFS/DFS race through mazes built by Kruskal's and Prim's. | JavaScript |
+
+#### 🌍 Open source
+
+I contribute to open source whenever something I use needs fixing or could be better. Bug fixes, features, docs: if I hit it, I'd rather send a PR than file a complaint. Browse my [**repositories**](https://github.com/b2pacific?tab=repositories) and [**pull requests**](https://github.com/pulls?q=is%3Apr+author%3Ab2pacific+is%3Apublic) to see what I've been up to.
 
 ---
 
@@ -124,19 +124,16 @@ var prashant = Engineer{
 <div align="center">
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=go,java,python,ts,js,cpp&theme=dark" />
+<img src="./assets/toolbox/languages.svg" alt="Go, Java, Python, TypeScript, JavaScript, C++" />
 
 **Data, Streaming & Storage**<br/>
-<img src="https://skillicons.dev/icons?i=kafka,dynamodb,redis,mongodb,mysql,postgres&theme=dark" />
-<img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white" height="48" />
-<img src="https://img.shields.io/badge/Aerospike-C22127?style=for-the-badge&logoColor=white" height="48" />
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" height="48" />
+<img src="./assets/toolbox/data.svg" alt="Kafka, Flink, Aerospike, DynamoDB, Redis, MongoDB, MySQL, PostgreSQL, Databricks" />
 
 **Cloud, Infra & Observability**<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,prometheus,grafana,githubactions,nginx&theme=dark" />
+<img src="./assets/toolbox/infra.svg" alt="AWS, Docker, Prometheus, Grafana, GitHub Actions, Nginx" />
 
 **Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,graphql,react&theme=dark" />
+<img src="./assets/toolbox/frameworks.svg" alt="Spring, Node.js, Express, GraphQL, React" />
 
 </div>
 
@@ -162,10 +159,15 @@ var prashant = Engineer{
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=b2pacific&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=b2pacific&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=b2pacific&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b2pacific/b2pacific/output/github-snake-dark.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/b2pacific/b2pacific/output/github-snake.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -183,6 +185,6 @@ Happy to nerd out about:
 
 ⚡ **Fun fact:** before all the backend work, I spent a summer making SHA-3 run on GPUs.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:00ADD8&height=100&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" />
 
 </div>
