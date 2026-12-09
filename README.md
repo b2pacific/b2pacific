@@ -3,8 +3,6 @@
 
 <img src="./assets/header.svg" width="100%" alt="Prashant Pandey · Backend & Platform Engineer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00ADD8&center=true&vCenter=true&width=640&lines=I+build+identity+platforms+that+millions+log+in+through.;I+write+Go+that+makes+cloud+bills+smaller.;I+taught+an+AI+agent+to+do+on-call+triage.;Currently%3A+building+something+new+%F0%9F%9A%A7" alt="Typing SVG" /></a>
-
 <p>
 <a href="https://www.linkedin.com/in/prashant-pandey-3545aa1ab/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/b2pacific"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
