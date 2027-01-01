@@ -105,6 +105,10 @@ var prashant = Engineer{
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🔑 [**revokebound**](https://github.com/b2pacific/revokebound) | OAuth delegation for AI agents, where "revoke" means it: revoking stops sub-agents too, and even writes that are already running. A design demo, not for production. | Go · OAuth 2.0 / DPoP · MCP · Postgres |
+| 🚨 [**incident-agent**](https://github.com/b2pacific/incident-agent) | Finds the root cause of a production incident and quotes its evidence. Code checks every quote, then a second model tries to prove the first one wrong. Read-only. | Go · LLMs · Kubernetes · MCP |
+| 🕸️ [**crossripple**](https://github.com/b2pacific/crossripple) | "What breaks in other repos if I change this endpoint?" Follows HTTP, gRPC and Kafka links across services, and ties them to issues, docs and Slack threads. | Go · tree-sitter · Postgres · MCP |
+| 🎲 [**rulebreaker**](https://github.com/b2pacific/rulebreaker) | Build rules on any event data without code, then let it search for the sequence of events that gets past them, before you go live. | Go · TypeScript · Z3 |
 | 🧠 [**local-mind**](https://github.com/b2pacific/local-mind) | A local-only personal agent: pgvector memory of your Gmail & WhatsApp, a small local model reasoning over it with tools, and it acts on the web only with your approval. | Python · Postgres · pgvector |
 | 🏭 [**sdlc-agent-team**](https://github.com/b2pacific/sdlc-agent-team) | Self-hosted multi-agent SDLC: an LLM router picks a pipeline (PM → Coding → Review → QA → Verifier) with retries, approval gates and an eval harness. | Python · LLMs |
 | 🔬 **Gophers Eye** | Feeds Go `pprof` traces through graph parsing + LLM analysis to find the expensive call stacks in a microservice. Profiling audits: 20 min → under 2. | Go · pprof · LLMs |
